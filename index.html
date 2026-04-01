@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskWebsite - Management Tugas Personal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="top-nav">
+      <div class="header-top">
+        <div class="header-brand">
+          <div class="logo">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 4L28 8V16L20 20L12 16V8L20 4Z" fill="#0052cc"/>
+              <path d="M20 12L26 15V21L20 24L14 21V15L20 12Z" fill="#003d99"/>
+              <path d="M20 20L24 22V26L20 28L16 26V22L20 20Z" fill="#002966"/>
+              <path d="M20 24L22 25V28L20 30L18 28V25L20 24Z" fill="#001a4d"/>
+            </svg>
+          </div>
+          <h1>TaskWebsite</h1>
+        </div>
+        <nav class="header-nav">
+          <a class="nav-btn" href="#home">Home</a>
+          <a class="nav-btn" href="#tugas-saya">Tugas Saya</a>
+        </nav>
+      </div>
+    </header>
+
+    <section id="home" class="home-section">
+        <h1 class="home-title">Selamat Datang di TaskWebsite!</h1>
+        <p class="home-description">Platform manajemen tugas personal untuk mahasiswa Sistem Informasi.</p>
+    </section>
+
+    <section class="profile-card">
+      <div class="profile-avatar">LH</div>
+      <div class="profile-info">
+        <h1>Lambok Hasibuan</h1>
+        <h2>Mahasiswa Sistem Informasi</h2>
+        <p>NIM: 230810093</p>
+        <p>Kelas: SI-C</p>
+        <p>Halo! Ini adalah web personal saya untuk mengelola dan mengumpulkan semua tugas kuliah.</p>
+      </div>
+
+    </section>
+
+    <input type="hidden" id="nama" value="Lambok Hasibuan" />
+    <input type="hidden" id="nim" value="230810093" />
+
+    <section id="tugas-saya">
+      <h2 class="section-title my-task-title">My Task</h2>
+      <div class="pertemuan-grid" id="pertemuan-grid"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
